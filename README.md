@@ -1,78 +1,78 @@
-> Esta página em português: [README-ptbr.md](https://github.com/vilelalabs/vilelalabs/blob/main/README-ptbr.md)
+> This page in English: [README.md](https://github.com/vilelalabs/vilelalabs/blob/main/README.md)
 
 # Henrique Vilela
 
-**Java Developer · AI Agent Engineering · Automation**
+**Desenvolvedor Java · Engenharia de Agentes de IA · Automação**
 
-Computer Engineer from Brazil, working remotely for an international fintech. I build data connectors, and the AI agent systems that research, write, test and ship them. My background mixes computing, electronics and music.
+Engenheiro da Computação, trabalho remotamente para uma fintech internacional. Desenvolvo conectores de dados e os sistemas de agentes de IA que pesquisam, escrevem, testam e entregam esses conectores. Minha formação mistura computação, eletrônica e música.
 
 [hvilela.com](https://hvilela.com) · [hvilelaeng@gmail.com](mailto:hvilelaeng@gmail.com) · [LinkedIn](https://www.linkedin.com/in/henrvilela)
 
 ---
 
-## Featured work: autonomous ticket-to-PR pipeline
+## Destaque: pipeline autônomo de ticket até PR
 
-*Work project. The code is private, so it is described here, not linked.*
+*Projeto do trabalho. O código é privado, por isso está descrito aqui e não tem link.*
 
-Given a Jira ticket number, the pipeline takes the ticket to a pull request ready for human review. It calls me only when a problem is serious or changes the solution.
+A partir do número de um ticket do Jira, o pipeline leva o ticket até uma pull request pronta para revisão humana. Ele só me chama quando o problema é grave ou muda a solução.
 
-- **Preflight:** checks VPN, connections and access before starting, so runs don't fail halfway.
-- **Diagnosis:** subagents investigate production data, the codebase, Slack threads and documentation, then propose a root cause and a fix.
-- **Implementation:** writes the fix on its own branch and validates the commits.
-- **Verification:** runs the application locally and in a dynamic test environment, with screenshots attached as evidence.
-- **Review loop:** opens the PR, watches for review comments, fixes simple change requests and re-runs the tests.
-- **Self-review:** checks the PR description, CI pipelines and SonarQube findings, and loops back until everything passes.
-- **Operations:** resumable JSON state, a progress dashboard, hourly Slack status updates, and git worktrees to work on several tickets in parallel.
+- **Pré-checagem:** confere VPN, conexões e acessos antes de começar, para a execução não parar no meio.
+- **Diagnóstico:** subagentes investigam dados de produção, o código, conversas do Slack e a documentação, e propõem a causa raiz e a correção.
+- **Implementação:** escreve a correção numa branch própria e valida os commits.
+- **Verificação:** roda a aplicação localmente e num ambiente de testes dinâmico, com prints anexados como evidência.
+- **Ciclo de revisão:** abre a PR, acompanha os comentários dos revisores, resolve pedidos de alteração simples e roda os testes de novo.
+- **Revisão própria:** confere a descrição da PR, os pipelines de CI e os apontamentos do SonarQube, e volta para corrigir até tudo passar.
+- **Operação:** estado retomável em JSON, painel de progresso, status de hora em hora no Slack e git worktrees para trabalhar em vários tickets em paralelo.
 
-It has run up to four hours unattended to solve a proof of concept, and teammates have started using it.
+Já rodou até quatro horas sem intervenção para resolver uma prova de conceito, e colegas de equipe começaram a usar.
 
-Built with Claude Code, Agent Skills, subagents, hooks, MCP and git worktrees. Next step: tracking success rate, token cost and time per stage, and choosing the model for each stage from those numbers.
+Feito com Claude Code, Agent Skills, subagentes, hooks, MCP e git worktrees. Próximo passo: medir taxa de acerto, custo em tokens e tempo por etapa, e escolher o modelo de cada etapa com base nesses números.
 
 ---
 
-## Selected projects
+## Projetos selecionados
 
-| Project | Description | Stack |
+| Projeto | Descrição | Stack |
 |---|---|---|
-| **Auto Affiliate** *(private)* | Finds products on Shopee, generates narrated promo videos and publishes them as YouTube Shorts with affiliate links. A GitHub Actions job keeps a numbered links site up to date. Over 1,000 Shorts published automatically. | Python · Flask · OpenAI · AWS Polly · Whisper · MoviePy · YouTube API · GitHub Actions |
-| **Zenith Gate** *(private)* | Web control panel that dispatches and monitors Claude Code agents across my personal projects. In daily use. | Python · Flask · Claude Code |
-| **AI personal assistant** *(private)* | Assistant built on Claude that manages my tasks in Notion and my Gmail inbox through MCP, with a private Telegram bot for notes and follow-ups. | Claude · MCP · Notion · Gmail · Telegram |
-| [webpmagix](https://github.com/vilelalabs/webpmagix) | Image-to-WebP converter with LGPD-compliant file handling, previously deployed on AWS EC2 behind NGINX. | Next.js 16 · TypeScript · AWS |
-| **Sega Master System stealth game** *(private)* | Homebrew stealth game for 8-bit hardware, built with AI agents. In development and already playable. | Sega Master System · Claude Code |
+| **Auto Affiliate** *(privado)* | Encontra produtos na Shopee, gera vídeos promocionais narrados e publica como Shorts no YouTube com links de afiliado. Um job no GitHub Actions mantém atualizado um site de links numerados. Mais de mil Shorts publicados automaticamente. | Python · Flask · OpenAI · AWS Polly · Whisper · MoviePy · YouTube API · GitHub Actions |
+| **Zenith Gate** *(privado)* | Painel web que dispara e acompanha agentes do Claude Code nos meus projetos pessoais. Uso diário. | Python · Flask · Claude Code |
+| **Assistente pessoal com IA** *(privado)* | Assistente feito sobre o Claude que gerencia minhas tarefas no Notion e meu Gmail via MCP, com um bot privado no Telegram para anotações e acompanhamento. | Claude · MCP · Notion · Gmail · Telegram |
+| [webpmagix](https://github.com/vilelalabs/webpmagix) | Conversor de imagens para WebP com tratamento de arquivos de acordo com a LGPD, já publicado em AWS EC2 com NGINX. | Next.js 16 · TypeScript · AWS |
+| **Jogo de furtividade para Sega Master System** *(privado)* | Jogo homebrew de furtividade para hardware de 8 bits, feito com agentes de IA. Em desenvolvimento e já jogável. | Sega Master System · Claude Code |
 
-More web, mobile, IoT and embedded work is in my public repositories.
+Mais projetos de web, mobile, IoT e embarcados estão nos meus repositórios públicos.
 
 ---
 
 ## Stack
 
-| Area | Tools |
+| Área | Ferramentas |
 |---|---|
-| Main | Java · Python · TypeScript · JavaScript |
-| AI and agents | Claude Code · Agent Skills · subagents · MCP · hooks · multi-agent orchestration |
-| Web and mobile | Next.js · React · React Native · Vue.js |
+| Principais | Java · Python · TypeScript · JavaScript |
+| IA e agentes | Claude Code · Agent Skills · subagentes · MCP · hooks · orquestração multiagente |
+| Web e mobile | Next.js · React · React Native · Vue.js |
 | DevOps | AWS · Terraform · Docker · Jenkins · GitHub Actions · SonarQube |
-| Data | PostgreSQL · MongoDB · Prisma · Firebase |
-| Embedded | C · C++ for Arduino · ESP32 / ESP8266 · Assembly for PIC |
+| Dados | PostgreSQL · MongoDB · Prisma · Firebase |
+| Embarcados | C · C++ para Arduino · ESP32 / ESP8266 · Assembly para PIC |
 
 ---
 
-## Education
+## Formação
 
-- **B.Sc. Computer Engineering**, Uninter, Curitiba, 2017–2022
-- **Industrial IT Technician**, ETE Presidente Vargas, Mogi das Cruzes, 2004–2005
-- **Licentiate in Piano**, Unincor, Três Corações, 2011–2013
-- **Classical Piano (technical course)**, Conservatório JKO, Pouso Alegre, 2010–2016
+- **Engenharia da Computação**, Uninter, Curitiba, 2017–2022
+- **Técnico em Informática Industrial**, ETE Presidente Vargas, Mogi das Cruzes, 2004–2005
+- **Licenciatura em Piano**, Unincor, Três Corações, 2011–2013
+- **Piano Erudito (técnico)**, Conservatório JKO, Pouso Alegre, 2010–2016
 
 ---
 
-## GitHub stats
+## Estatísticas no GitHub
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=vilelalabs&show_icons=true&hide_border=true&theme=github_dark">
-  <img alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=vilelalabs&show_icons=true&hide_border=true&theme=default">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=vilelalabs&show_icons=true&hide_border=true&theme=github_dark&locale=pt-br">
+  <img alt="Estatísticas no GitHub" src="https://github-readme-stats.vercel.app/api?username=vilelalabs&show_icons=true&hide_border=true&theme=default&locale=pt-br">
 </picture>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=vilelalabs&layout=compact&langs_count=6&hide_border=true&theme=github_dark">
-  <img alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vilelalabs&layout=compact&langs_count=6&hide_border=true&theme=default">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=vilelalabs&layout=compact&langs_count=6&hide_border=true&theme=github_dark&locale=pt-br">
+  <img alt="Linguagens mais usadas" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vilelalabs&layout=compact&langs_count=6&hide_border=true&theme=default&locale=pt-br">
 </picture>
