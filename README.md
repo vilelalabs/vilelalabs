@@ -34,14 +34,13 @@ Built with Claude Code, Agent Skills, subagents, hooks, MCP and git worktrees. N
 
 | Project | Description | Stack |
 |---|---|---|
-| [webpmagix](https://github.com/vilelalabs/webpmagix) | Web app that converts PNG, JPEG and TIFF images to WebP on the server, with LGPD-compliant file handling. | Next.js 16 · React 19 · TypeScript |
-| [kanplan](https://github.com/vilelalabs/kanplan) | Kanban planning app with English and Portuguese interfaces. | Next.js · Prisma |
-| [project-time-tracker](https://github.com/vilelalabs/project-time-tracker) | Time tracking per project, with Google sign-in. | Next.js · TypeScript · Prisma · MongoDB |
-| [audio-music-divider](https://github.com/vilelalabs/audio-music-divider) | Splits long MP3 recordings into separate tracks by detecting silence. CLI and GUI. | Python |
-| [AmostradorAutomatico](https://github.com/vilelalabs/AmostradorAutomatico) | Configurable controller for a gas sampling lab: temperature-driven relay bank and timed cycles. | Embedded C++ |
-| [vlhome](https://github.com/vilelalabs/vlhome) | Mobile app that controls my home automation devices. | React Native · Firebase · IoT |
+| **Auto Affiliate** *(private)* | Finds products on Shopee, generates narrated promo videos and publishes them as YouTube Shorts with affiliate links. A GitHub Actions job keeps a numbered links site up to date. Over 1,000 Shorts published automatically. | Python · Flask · OpenAI · AWS Polly · Whisper · MoviePy · YouTube API · GitHub Actions |
+| **Zenith Gate** *(private)* | Web control panel that dispatches and monitors Claude Code agents across my personal projects. In daily use. | Python · Flask · Claude Code |
+| **AI personal assistant** *(private)* | Assistant built on Claude that manages my tasks in Notion and my Gmail inbox through MCP, with a private Telegram bot for notes and follow-ups. | Claude · MCP · Notion · Gmail · Telegram |
+| [webpmagix](https://github.com/vilelalabs/webpmagix) | Image-to-WebP converter with LGPD-compliant file handling, previously deployed on AWS EC2 behind NGINX. | Next.js 16 · TypeScript · AWS |
+| **Sega Master System stealth game** *(private)* | Homebrew stealth game for 8-bit hardware, built with AI agents. In development and already playable. | Sega Master System · Claude Code |
 
-Also in progress, outside this account: a Python pipeline that turns Shopee listings into YouTube videos and updates a links site through GitHub Actions, and a homebrew stealth game for the Sega Master System, both built with AI agents.
+More web, mobile, IoT and embedded work is in my public repositories.
 
 ---
 
