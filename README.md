@@ -4,7 +4,7 @@
 
 Computer Engineer from Brazil, working remotely for an international fintech. I build data connectors, and the AI agent systems that research, write, test and ship them.
 
-🌐 [hvilela.com](https://hvilela.com) · 💼 [LinkedIn](https://www.linkedin.com/in/SEU-USUARIO)
+🌐 [hvilela.com](https://hvilela.com) · 💼 [LinkedIn](https://www.linkedin.com/in/henrvilela/)
 
 ---
 
