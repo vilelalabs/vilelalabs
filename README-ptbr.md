@@ -17,7 +17,7 @@ Engenheiro da Computação, trabalho remotamente para uma fintech internacional.
 A partir do número de um ticket do Jira, o pipeline leva o ticket até uma pull request pronta para revisão humana. Ele só me chama quando o problema é grave ou muda a solução.
 
 - **Pré-checagem:** confere VPN, conexões e acessos antes de começar, para a execução não parar no meio.
-- **Diagnóstico:** subagentes investigam dados de produção, o código, conversas do Slack e a documentação, e propõem a causa raiz e a correção.
+- **Diagnóstico:** subagentes investigam logs e dados de diagnóstico, o código, conversas do Slack e a documentação, e propõem a causa raiz e a correção.
 - **Implementação:** escreve a correção numa branch própria e valida os commits.
 - **Verificação:** roda a aplicação localmente e num ambiente de testes dinâmico, com prints anexados como evidência.
 - **Ciclo de revisão:** abre a PR, acompanha os comentários dos revisores, resolve pedidos de alteração simples e roda os testes de novo.
@@ -34,14 +34,13 @@ Feito com Claude Code, Agent Skills, subagentes, hooks, MCP e git worktrees. Pr�
 
 | Projeto | Descrição | Stack |
 |---|---|---|
-| [webpmagix](https://github.com/vilelalabs/webpmagix) | App web que converte imagens PNG, JPEG e TIFF para WebP no servidor, com tratamento de arquivos de acordo com a LGPD. | Next.js 16 · React 19 · TypeScript |
-| [kanplan](https://github.com/vilelalabs/kanplan) | App de planejamento em kanban, com interface em português e inglês. | Next.js · Prisma |
-| [project-time-tracker](https://github.com/vilelalabs/project-time-tracker) | Controle de tempo por projeto, com login pelo Google. | Next.js · TypeScript · Prisma · MongoDB |
-| [audio-music-divider](https://github.com/vilelalabs/audio-music-divider) | Divide gravações longas em MP3 em faixas separadas, detectando os silêncios. CLI e interface gráfica. | Python |
-| [AmostradorAutomatico](https://github.com/vilelalabs/AmostradorAutomatico) | Controlador configurável para laboratório de amostragem de gases: banco de relés acionado por temperatura e ciclos temporizados. | C++ embarcado |
-| [vlhome](https://github.com/vilelalabs/vlhome) | App mobile que controla os meus dispositivos de automação residencial. | React Native · Firebase · IoT |
+| **Auto Affiliate** *(privado)* | Encontra produtos na Shopee, gera vídeos promocionais narrados e publica como Shorts no YouTube com links de afiliado. Um job no GitHub Actions mantém atualizado um site de links numerados. Mais de mil Shorts publicados automaticamente. | Python · Flask · OpenAI · AWS Polly · Whisper · MoviePy · YouTube API · GitHub Actions |
+| **Zenith Gate** *(privado)* | Painel web que dispara e acompanha agentes do Claude Code nos meus projetos pessoais. Uso diário. | Python · Flask · Claude Code |
+| **Assistente pessoal com IA** *(privado)* | Assistente feito sobre o Claude que gerencia minhas tarefas no Notion e meu Gmail via MCP, com um bot privado no Telegram para anotações e acompanhamento. | Claude · MCP · Notion · Gmail · Telegram |
+| [webpmagix](https://github.com/vilelalabs/webpmagix) | Conversor de imagens para WebP com tratamento de arquivos de acordo com a LGPD, já publicado em AWS EC2 com NGINX. | Next.js 16 · TypeScript · AWS |
+| **Jogo de furtividade para Sega Master System** *(privado)* | Jogo homebrew de furtividade para hardware de 8 bits, feito com agentes de IA. Em desenvolvimento e já jogável. | Sega Master System · Claude Code |
 
-Em andamento, fora desta conta: um pipeline em Python que transforma anúncios da Shopee em vídeos para o YouTube e atualiza um site de links via GitHub Actions, e um jogo de furtividade para Sega Master System, ambos feitos com agentes de IA.
+Mais projetos de web, mobile, IoT e embarcados estão nos meus repositórios públicos.
 
 ---
 
