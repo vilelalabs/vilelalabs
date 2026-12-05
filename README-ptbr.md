@@ -1,83 +1,79 @@
-[<img src="TopScreenGitHub.gif">](https://hvilela.com)
+> This page in English: [README.md](https://github.com/vilelalabs/vilelalabs/blob/main/README.md)
 
-> Para ver esta página em Inglês [clique aqui](https://github.com/vilelalabs/vilelalabs/blob/main/README.md)
-> 
-> To see this page in English [click here](https://github.com/vilelalabs/vilelalabs/blob/main/README.md)
----
+# Henrique Vilela
 
+**Desenvolvedor Java · Engenharia de Agentes de IA · Automação**
 
+Engenheiro da Computação, trabalho remotamente para uma fintech internacional. Desenvolvo conectores de dados e os sistemas de agentes de IA que pesquisam, escrevem, testam e entregam esses conectores. Minha formação mistura computação, eletrônica e música.
 
-Bom dia, boa tarde e boa noite! Meu nome é Henrique e tenho um currículo misto entre música e computação:
-
-## Minhas Formações
-
-👨‍💻 (Superior) Engenheiro da Computação pela Uninter (Curitiba - PR) - [2017-2022]
-
-🔧 (Técnico) Informática Industrial pela ETE Presidente Vargas (Mogi das Cruzes - SP) - [2004-2005]
-
-🎹 (Superior) Licenciatura em Piano pela Unincor (Três Corações - MG) - [2011-2013]
-
-🎼 (Técnico) Piano Erudito pelo Conservatório JKO (Pouso Alegre - MG) - [2010-2016]
-
-
-##  Você encontrará neste Git...
-
-🌐 Projetos relacionados a Front-end, Back-end e DevOps
-
-🤖 Software Bots / Scrappers (em python, nodejs, etc)
-
-💡 Internet of things (IOT) / Internet das coisas
-
-🔌 Circuitos de Eletrônica Digital e Analógica
-
-🎮 Games / Jogos para PC (e futuramente Mobile)
-
-📖 Materiais de Cursos Realizados
-
-🎼 Partituras? Talvez disponibilize alguma coisa de meus trabalhos musicais aqui
+[hvilela.com](https://hvilela.com) · [hvilelaeng@gmail.com](mailto:hvilelaeng@gmail.com) · [LinkedIn](https://www.linkedin.com/in/henrvilela)
 
 ---
 
-Você pode encontrar algumas informações a mais no site: [HVilela](https://hvilela.com).
+## Destaque: pipeline autônomo de ticket até PR
 
-<!-- passo a passo para os ícones em:
-      https://javascript.plainenglish.io/how-to-make-custom-language-badges-for-your-profile-using-shields-io-d2aeaf016b6b
-      usando https://shields.io/ e ícones de https://simpleicons.org/-->
-## Já passei por estas linguagens/frameworks: 
+*Projeto do trabalho. O código é privado, por isso está descrito aqui e não tem link.*
 
-#### Mais utilizadas ultimamente
-![](https://img.shields.io/badge/-Java-007396?logo=java&logoColor=white&style=plastic)
-![](https://img.shields.io/badge/-TypeScript-007ACC?logo=typescript&logoColor=white&style=plastic) 
-![](https://img.shields.io/badge/-ReactJs-61DAFB?logo=react&logoColor=white&style=plastic)
-![](https://img.shields.io/badge/-C++-00599C?logo=cplusplus&logoColor=white&style=plastic) 
-#### Devops
-![](https://img.shields.io/badge/AWS-FF9900?logo=amazonaws&logoColor=black&style=plastic)
-![](https://img.shields.io/badge/-Terraform-7B42BC?logo=terraform&logoColor=white&style=plastic)
-![](https://img.shields.io/badge/-Docker-2496ED?logo=docker&logoColor=white&style=plastic)
-![](https://img.shields.io/badge/-Jenkins-D24939?logo=jenkins&logoColor=white&style=plastic)
-#### Complementares
-![](https://img.shields.io/badge/-PostrgeSQL-4169E1?logo=PostgreSQL&logoColor=white&style=plastic)
-![](https://img.shields.io/badge/MongoDB-4EA94B?logo=mongodb&logoColor=black&style=plastic)
-![](https://img.shields.io/badge/-C++%20for%20Arduino-00979D?logo=arduino&logoColor=white&style=plastic) 
-![](https://img.shields.io/badge/-C-A8B9CC?logo=c&logoColor=white&style=plastic) 
-![](https://img.shields.io/badge/-Assembly%20for%20PIC-007AAC?logo=assemblyscript&logoColor=white&style=plastic)
-![](https://img.shields.io/badge/-JavaScript-F7DF1E?logo=javascript&logoColor=white&style=plastic)
-![](https://img.shields.io/badge/-React%20Native-61DAFB?logo=react&logoColor=white&style=plastic)
-![](https://img.shields.io/badge/-Python-007AAC?logo=python&logoColor=white&style=plastic)
-![](https://img.shields.io/badge/-VueJS-4FC08D?logo=vue.js&logoColor=white&style=plastic)
+A partir do número de um ticket do Jira, o pipeline leva o ticket até uma pull request pronta para revisão humana. Ele só me chama quando o problema é grave ou muda a solução.
 
-<!--
-## Estatísticas no Git...
-<!-- estatísticas e configurações em : https://github.com/anuraghazra/github-readme-stats --
-![Stats](https://github-readme-stats.vercel.app/api?username=vilelalabs&show_icons=true&theme=radical&custom_title=Minhas%20estatísticas%20no%20Github)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=vilelalabs&show_icons=true&theme=radical&langs_count=5)
+- **Pré-checagem:** confere VPN, conexões e acessos antes de começar, para a execução não parar no meio.
+- **Diagnóstico:** subagentes investigam dados de produção, o código, conversas do Slack e a documentação, e propõem a causa raiz e a correção.
+- **Implementação:** escreve a correção numa branch própria e valida os commits.
+- **Verificação:** roda a aplicação localmente e num ambiente de testes dinâmico, com prints anexados como evidência.
+- **Ciclo de revisão:** abre a PR, acompanha os comentários dos revisores, resolve pedidos de alteração simples e roda os testes de novo.
+- **Revisão própria:** confere a descrição da PR, os pipelines de CI e os apontamentos do SonarQube, e volta para corrigir até tudo passar.
+- **Operação:** estado retomável em JSON, painel de progresso, status de hora em hora no Slack e git worktrees para trabalhar em vários tickets em paralelo.
 
-[![Card](https://github-readme-stats.vercel.app/api/pin/?username=vilelalabs&repo=VLHome&show_icons=true&theme=radical)](https://github.com/vilelalabs/vlhome)
-[![Card](https://github-readme-stats.vercel.app/api/pin/?username=vilelalabs&repo=vlhomeHFModel02&show_icons=true&theme=radical)](https://github.com/vilelalabs/vlhomeHFModel02)
-[![Card](https://github-readme-stats.vercel.app/api/pin/?username=vilelalabs&repo=VilelaBot&show_icons=true&theme=radical)](https://github.com/vilelalabs/VilelaBot)
-[![Card](https://github-readme-stats.vercel.app/api/pin/?username=vilelalabs&repo=PacSnake&show_icons=true&theme=radical)](https://github.com/vilelalabs/PacSnake)
-[![Card](https://github-readme-stats.vercel.app/api/pin/?username=vilelalabs&repo=ESP-Loader-Board&show_icons=true&theme=radical)](https://github.com/vilelalabs/ESP-Loader-Board)
-[![Card](https://github-readme-stats.vercel.app/api/pin/?username=vilelalabs&repo=Updates-on-RNEspTouch.java&show_icons=true&theme=radical)](https://github.com/vilelalabs/Updates-on-RNEspTouch.java)
-[![Card](https://github-readme-stats.vercel.app/api/pin/?username=vilelalabs&repo=React-Native-Sortable-Grid&show_icons=true&theme=radical)](https://github.com/vilelalabs/react-native-sortable-grid)
-[![Card](https://github-readme-stats.vercel.app/api/pin/?username=vilelalabs&repo=BikeSpeedometer&show_icons=true&theme=radical)](https://github.com/vilelalabs/BikeSpeedometer)
--->
+Já rodou até quatro horas sem intervenção para resolver uma prova de conceito, e colegas de equipe começaram a usar.
+
+Feito com Claude Code, Agent Skills, subagentes, hooks, MCP e git worktrees. Próximo passo: medir taxa de acerto, custo em tokens e tempo por etapa, e escolher o modelo de cada etapa com base nesses números.
+
+---
+
+## Projetos selecionados
+
+| Projeto | Descrição | Stack |
+|---|---|---|
+| [webpmagix](https://github.com/vilelalabs/webpmagix) | App web que converte imagens PNG, JPEG e TIFF para WebP no servidor, com tratamento de arquivos de acordo com a LGPD. | Next.js 16 · React 19 · TypeScript |
+| [kanplan](https://github.com/vilelalabs/kanplan) | App de planejamento em kanban, com interface em português e inglês. | Next.js · Prisma |
+| [project-time-tracker](https://github.com/vilelalabs/project-time-tracker) | Controle de tempo por projeto, com login pelo Google. | Next.js · TypeScript · Prisma · MongoDB |
+| [audio-music-divider](https://github.com/vilelalabs/audio-music-divider) | Divide gravações longas em MP3 em faixas separadas, detectando os silêncios. CLI e interface gráfica. | Python |
+| [AmostradorAutomatico](https://github.com/vilelalabs/AmostradorAutomatico) | Controlador configurável para laboratório de amostragem de gases: banco de relés acionado por temperatura e ciclos temporizados. | C++ embarcado |
+| [vlhome](https://github.com/vilelalabs/vlhome) | App mobile que controla os meus dispositivos de automação residencial. | React Native · Firebase · IoT |
+
+Em andamento, fora desta conta: um pipeline em Python que transforma anúncios da Shopee em vídeos para o YouTube e atualiza um site de links via GitHub Actions, e um jogo de furtividade para Sega Master System, ambos feitos com agentes de IA.
+
+---
+
+## Stack
+
+| Área | Ferramentas |
+|---|---|
+| Principais | Java · Python · TypeScript · JavaScript |
+| IA e agentes | Claude Code · Agent Skills · subagentes · MCP · hooks · orquestração multiagente |
+| Web e mobile | Next.js · React · React Native · Vue.js |
+| DevOps | AWS · Terraform · Docker · Jenkins · GitHub Actions · SonarQube |
+| Dados | PostgreSQL · MongoDB · Prisma · Firebase |
+| Embarcados | C · C++ para Arduino · ESP32 / ESP8266 · Assembly para PIC |
+
+---
+
+## Formação
+
+- **Engenharia da Computação**, Uninter, Curitiba, 2017–2022
+- **Técnico em Informática Industrial**, ETE Presidente Vargas, Mogi das Cruzes, 2004–2005
+- **Licenciatura em Piano**, Unincor, Três Corações, 2011–2013
+- **Piano Erudito (técnico)**, Conservatório JKO, Pouso Alegre, 2010–2016
+
+---
+
+## Estatísticas no GitHub
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=vilelalabs&show_icons=true&hide_border=true&theme=github_dark&locale=pt-br">
+  <img alt="Estatísticas no GitHub" src="https://github-readme-stats.vercel.app/api?username=vilelalabs&show_icons=true&hide_border=true&theme=default&locale=pt-br">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=vilelalabs&layout=compact&langs_count=6&hide_border=true&theme=github_dark&locale=pt-br">
+  <img alt="Linguagens mais usadas" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vilelalabs&layout=compact&langs_count=6&hide_border=true&theme=default&locale=pt-br">
+</picture>
