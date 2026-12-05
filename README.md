@@ -1,81 +1,54 @@
-[<img src="TopScreenGitHub.gif">](https://hvilela.com)
+# Hi, I'm Henrique Vilela
 
+**Java Developer · AI Agent Engineering · Automation**
 
-> Para ver esta página em Português [clique aqui](https://github.com/vilelalabs/vilelalabs/blob/main/README-ptbr.md)
-> 
-> To see this page in Portuguese [click here](https://github.com/vilelalabs/vilelalabs/blob/main/README-ptbr.md)
----
+Computer Engineer from Brazil, working remotely for an international fintech. I build data connectors, and the AI agent systems that research, write, test and ship them.
 
-Good morning, afternoon, evening and night! My name's Henrique and I have a mixed knowledge base between computing and music:
-
-## Academic Backgrounds
-
-👨‍💻 (Bachelor) Computer Engineer - Uninter (Curitiba - PR - Brazil) - [2017-2022]
-
-🔧 (Tech) Industrial IT Technician - ETE Presidente Vargas (Mogi das Cruzes - SP - Brazil) - [2004-2005]
-
-🎹 (Major) Degree in Piano - Unincor (Três Corações - MG - Brazil) - [2011-2013]
-
-🎼 (Tech) Classical Piano - Conservatory JKO (Pouso Alegre - MG - Brazil) - [2010-2016]
-
-
-##  Você encontrará neste Git...
-
-🌐 Front-end, Back-end and DevOps related projects
-
-🤖 Software Bots / Scrappers (in python, nodejs, etc)
-
-💡 Internet of things (IOT)
-
-🔌 Digital and Analog Electronic Circuits
-
-🎮 PC Games programming (and mobile in future)
-
-📖 Courses Materials I've Taken
-
-🎼 Music Scores? Maybe I put something here...
+🌐 [hvilela.com](https://hvilela.com) · 💼 [LinkedIn](https://www.linkedin.com/in/SEU-USUARIO)
 
 ---
 
-You can find more here: [HVilela](https://hvilela.com).
+## ⚡ Featured: autonomous ticket-to-PR pipeline
 
-## I've been through these languages/frameworks:
+*Work project, private code. Described here, not linked.*
 
-#### Most Used Lastly...
-![](https://img.shields.io/badge/-Java-007396?logo=java&logoColor=white&style=plastic)
-![](https://img.shields.io/badge/Next%20js-333333?logo=nextdotjs&logoColor=black&style=plastic)
-![](https://img.shields.io/badge/-TypeScript-007ACC?logo=typescript&logoColor=white&style=plastic) 
-![](https://img.shields.io/badge/-ReactJs-61DAFB?logo=react&logoColor=white&style=plastic)
-![](https://img.shields.io/badge/-C++-00599C?logo=cplusplus&logoColor=white&style=plastic) 
-#### Devops
-![](https://img.shields.io/badge/AWS-FF9900?logo=amazonaws&logoColor=black&style=plastic)
-![](https://img.shields.io/badge/-Terraform-7B42BC?logo=terraform&logoColor=white&style=plastic)
-![](https://img.shields.io/badge/-Docker-2496ED?logo=docker&logoColor=white&style=plastic)
-![](https://img.shields.io/badge/-Jenkins-D24939?logo=jenkins&logoColor=white&style=plastic)
-#### Additionals
-![](https://img.shields.io/badge/-PostrgeSQL-4169E1?logo=PostgreSQL&logoColor=white&style=plastic)
-![](https://img.shields.io/badge/MongoDB-4EA94B?logo=mongodb&logoColor=black&style=plastic)
-![](https://img.shields.io/badge/-C++%20for%20Arduino-00979D?logo=arduino&logoColor=white&style=plastic) 
-![](https://img.shields.io/badge/-C-A8B9CC?logo=c&logoColor=white&style=plastic) 
-![](https://img.shields.io/badge/-Assembly%20for%20PIC-007AAC?logo=assemblyscript&logoColor=white&style=plastic)
-![](https://img.shields.io/badge/-JavaScript-F7DF1E?logo=javascript&logoColor=white&style=plastic)
-![](https://img.shields.io/badge/-React%20Native-61DAFB?logo=react&logoColor=white&style=plastic)
-![](https://img.shields.io/badge/-Python-007AAC?logo=python&logoColor=white&style=plastic)
-![](https://img.shields.io/badge/-VueJS-4FC08D?logo=vue.js&logoColor=white&style=plastic)
+I give it a Jira ticket number. It takes the ticket to a pull request ready for human review, and only calls me when something is serious or changes the solution.
 
-<!--
-## Git Statistics...
-<!-- estatísticas e configurações em : https://github.com/anuraghazra/github-readme-stats --
-![Stats](https://github-readme-stats.vercel.app/api?username=vilelalabs&show_icons=true&theme=radical&custom_title=Minhas%20estatísticas%20no%20Github) 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=vilelalabs&show_icons=true&theme=radical&langs_count=5)
+- **Preflight:** checks VPN, connections and access before starting, so runs don't die halfway.
+- **Diagnosis:** subagents investigate production data, the codebase, Slack threads and documentation, then propose a root cause and a fix.
+- **Implementation:** writes the fix on its own branch and validates the commits.
+- **Verification:** runs the app locally and in a dynamic test environment, with screenshots attached as evidence.
+- **PR loop:** opens the PR, watches for review comments, fixes simple change requests and re-runs the tests on its own.
+- **Self-review:** checks the PR description, CI pipelines and SonarQube findings, and loops back until everything passes.
+- **Operations:** resumable JSON state, a visual progress dashboard, hourly Slack status updates, and git worktrees to work on several tickets in parallel.
 
-[![Card](https://github-readme-stats.vercel.app/api/pin/?username=vilelalabs&repo=VLHome&show_icons=true&theme=radical)](https://github.com/vilelalabs/vlhome)
-[![Card](https://github-readme-stats.vercel.app/api/pin/?username=vilelalabs&repo=vlhomeHFModel02&show_icons=true&theme=radical)](https://github.com/vilelalabs/vlhomeHFModel02)
-[![Card](https://github-readme-stats.vercel.app/api/pin/?username=vilelalabs&repo=tasklist2&show_icons=true&theme=radical)](https://github.com/vilelalabs/tasklist2)
-[![Card](https://github-readme-stats.vercel.app/api/pin/?username=vilelalabs&repo=AmostradorAutomatico&show_icons=true&theme=radical)](https://github.com/vilelalabs/AmostradorAutomatico)
-[![Card](https://github-readme-stats.vercel.app/api/pin/?username=vilelalabs&repo=PacSnake&show_icons=true&theme=radical)](https://github.com/vilelalabs/PacSnake)
-[![Card](https://github-readme-stats.vercel.app/api/pin/?username=vilelalabs&repo=ESP-Loader-Board&show_icons=true&theme=radical)](https://github.com/vilelalabs/ESP-Loader-Board)
-[![Card](https://github-readme-stats.vercel.app/api/pin/?username=vilelalabs&repo=Updates-on-RNEspTouch.java&show_icons=true&theme=radical)](https://github.com/vilelalabs/Updates-on-RNEspTouch.java)
-[![Card](https://github-readme-stats.vercel.app/api/pin/?username=vilelalabs&repo=React-Native-Sortable-Grid&show_icons=true&theme=radical)](https://github.com/vilelalabs/react-native-sortable-grid)
-[![Card](https://github-readme-stats.vercel.app/api/pin/?username=vilelalabs&repo=BikeSpeedometer&show_icons=true&theme=radical)](https://github.com/vilelalabs/BikeSpeedometer)
--->
+**Results:** ran up to **4 hours unattended** to solve a proof of concept, and has been adopted by teammates.
+
+**Built with:** Claude Code · Agent Skills (composed skills) · subagents · hooks · MCP · git worktrees
+
+**Next:** success rate, token cost and time per stage, used to pick the right model for each step.
+
+---
+
+## 🛠️ Side projects
+
+- **Auto Affiliate:** a Python pipeline that collects Shopee listings, generates promo videos, uploads them to YouTube and updates a links site through GitHub Actions. Claude coordinates the runs, and a UI allows manual control.
+- **Sega Master System stealth game:** a homebrew stealth game for 8-bit hardware, built with AI assistance. A playable demo ROM runs on real-hardware constraints.
+
+---
+
+## 🧰 Stack
+
+| Area | Tools |
+|---|---|
+| Languages | Java · Python · JavaScript |
+| AI & agents | Claude Code · Agent Skills · subagents · MCP · hooks · multi-agent orchestration · context engineering |
+| Dev & CI/CD | Git (worktrees) · GitHub Actions · SonarQube · Jira · Slack integrations |
+| Mobile & web | React Native · web development |
+| Hardware | Arduino · ESP32 / ESP8266 |
+
+---
+
+## 📫 Get in touch
+
+Open to conversations about **AI agent engineering**, **developer automation** and **Java backend** roles.
